@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv/
+env/
+venv/
+
+# VS Code settings
+.vscode/
+
+# MacOS
+.DS_Store
+
+# MBOX archives and state
+imap-archive/
+*/state.json
+*.mbox
+
+# Secrets and config
+.env
+accounts.json
+
+# Test output
+*.log
+*.tmp
+
+# Jupyter/IPython
+.ipynb_checkpoints/
